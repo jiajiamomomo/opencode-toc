@@ -38,35 +38,22 @@ All shortcuts are registered in OpenCode's **Settings › Shortcuts** under the 
 
 - **OpenCode Desktop v2** supporting GUI plugin Contract `1.15` or newer (e.g., OpenCode `v2.6+`).
 
-### Load Locally in OpenCode Desktop
+### Install via OpenCode CLI
 
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/jiajiamomomo/opencode-toc.git
-   ```
-
-2. Add the local plugin path to your global OpenCode configuration (`~/.config/opencode/opencode.jsonc`):
-
-   ```jsonc
-   {
-     "plugins": [
-       "/absolute/path/to/opencode-toc"
-     ]
-   }
-   ```
-
-3. Restart OpenCode Desktop (or launch with `--plugin-hot` during development).
-
-### Install as a Package (once published)
-
-```jsonc
-{
-  "plugins": [
-    "opencode-toc"
-  ]
-}
+```bash
+opencode plugin add github:jiajiamomomo/opencode-toc
 ```
+
+Then restart OpenCode Desktop to activate the plugin.
+
+### Load a Local Clone (Development)
+
+```bash
+git clone https://github.com/jiajiamomomo/opencode-toc.git
+opencode plugin add /absolute/path/to/opencode-toc
+```
+
+Restart OpenCode Desktop (or launch with `--plugin-hot` during development).
 
 ## Settings
 
