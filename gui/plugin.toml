@@ -1,0 +1,52 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-toc"
+name = "OpenCode TOC"
+version = "0.1.0"
+contract = "1.15"
+description = "Floating prompt navigator (TOC) with scroll-spy, keyword filtering, and keyboard shortcuts."
+entry = "init.js"
+license = "MIT"
+
+[[stores]]
+name = "position"
+scope = "global"
+
+[[stores]]
+name = "highlightPrompt"
+scope = "global"
+
+[[stores]]
+name = "language"
+scope = "global"
+
+[[stores]]
+name = "shortcuts"
+scope = "global"
+
+[[settings_search]]
+id = "opencode-toc.highlight-prompt"
+page = "plugins"
+title = "Highlight Active Prompt"
+description = "Pulse-highlight jumped prompts and emphasize round numbers and active border in TOC."
+keywords = "toc prompt highlight border number"
+
+[[settings_search]]
+id = "opencode-toc.language"
+page = "plugins"
+title = "TOC Language"
+description = "Choose Traditional Chinese, Simplified Chinese, English, or follow OpenCode."
+keywords = "toc language locale chinese english"
+
+[[settings_search]]
+id = "opencode-toc.reset-position"
+page = "plugins"
+title = "Reset TOC Position"
+description = "Restore the floating TOC overlay to its default top-right position."
+keywords = "toc position reset drag overlay"
+
+[[settings_search]]
+id = "opencode-toc.reset-shortcuts"
+page = "plugins"
+title = "Reset TOC Shortcuts"
+description = "Restore all OpenCode TOC keyboard shortcuts to their default bindings."
+keywords = "toc shortcuts keybind hotkeys reset"

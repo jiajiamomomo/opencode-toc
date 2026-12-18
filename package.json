@@ -1,0 +1,26 @@
+{
+  "name": "opencode-toc",
+  "version": "0.1.0",
+  "description": "A lightweight floating table-of-contents (TOC) prompt navigator for OpenCode Desktop.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "validate": "bun run scripts/validate-manifest.ts",
+    "check": "bun run validate && bun run typecheck && bun test"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.6.3",
+    "@types/bun": "latest",
+    "typescript": "^5.8.3"
+  }
+}
