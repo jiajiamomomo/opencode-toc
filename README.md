@@ -123,6 +123,11 @@ For live iteration inside OpenCode Desktop, start OpenCode with `--plugin-hot`. 
 
 - **Manual-scroll top-edge threshold**: OpenCode Desktop's `Timeline.ActiveMessage()` (Contract `1.15–1.21`) reports the message anchored at the very top edge (`y <= 0`) of the timeline viewport and does not expose scroll pixel offsets or visible message rects. Programmatic jumps via the TOC list, toolbar buttons, or shortcuts (`⤒` / `↑` / `↓` / `⤓`) track the target round accurately across sticky-header clearance, whereas during pure manual wheel scrolling the active round switches only once a prompt bubble's top edge crosses the top of the viewport.
 
+## Contributors
+
+- **jiajiamomomo** — Project creator & maintainer
+- **Google Antigravity** — AI coding assistant & co-developer
+
 ## License
 
 [MIT](./LICENSE)

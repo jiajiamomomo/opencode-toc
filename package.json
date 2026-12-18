@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "A lightweight floating table-of-contents (TOC) prompt navigator for OpenCode Desktop.",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "jiajiamomomo",
+      "url": "https://github.com/jiajiamomomo"
+    },
+    {
+      "name": "Google Antigravity"
+    }
+  ],
   "type": "module",
   "exports": {
     "./gui-experimental": "./gui/plugin.toml"
